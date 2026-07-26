@@ -12,6 +12,7 @@ import { CONDITIONS } from './data/conditions.js?v=1784616405415';
 import { MEDICATIONS } from './data/medications.js?v=1784616405415';
 import { ANATOMY_TERMS } from './config.js?v=1784616405415';
 import { initLangUI } from './langUI.js?v=1784616405415';
+import { inject } from '@vercel/analytics';
 
 function applyDeepLink() {
   const params = new URLSearchParams(location.search);
@@ -53,6 +54,9 @@ function applyDeepLink() {
 import { initI18n } from './i18n.js?v=1784616405415';
 
 async function init() {
+  // Initialize Vercel Web Analytics
+  inject();
+  
   await initI18n();
   // Build sidebar DOM
   buildSidebar();

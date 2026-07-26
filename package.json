@@ -24,6 +24,7 @@
   "homepage": "https://github.com/Aryaman200/anatomy101#readme",
   "dependencies": {
     "@supabase/supabase-js": "^2.110.7",
+    "@vercel/analytics": "^2.0.1",
     "@vitalets/google-translate-api": "^9.2.1",
     "mongodb": "^7.5.0",
     "razorpay": "^2.9.5"
